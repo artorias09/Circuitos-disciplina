@@ -1,25 +1,24 @@
-# Circuitos Elétricos
+# Circuit Lab — Circuitos Elétricos
+Material complementar não oficial para Engenharia Física, EEL–USP. Aprendizagem ativa: prever, calcular, simular, medir e explicar. A plataforma não atribui notas oficiais.
 
-Landing page de apoio à disciplina de Circuitos Elétricos da EEL–USP. Os nove módulos seguem o índice da turma de 2026 e apresentam problemas de autoria própria. A proposta didática combina previsão, cálculo, simulação ou medição e discussão dos desvios.
+**Acesso:** https://artorias09.github.io/circuitos-disciplina/
 
-## Quer fazer um igual? 
+## Uso local
+Execute `python -m http.server 8000` na raiz do repositório e acesse http://localhost:8000. Módulos JavaScript e service workers exigem servidor HTTP local ou HTTPS; abrir o HTML por file:// não é equivalente. Os recursos internos podem ficar disponíveis offline após instalação do cache. CircuitJS, links externos e videoaulas exigem rede.
 
-1. Clone este repositório ou extraia o ZIP do projeto.
-2. Abra a pasta no VS Code.
-3. Abra `index.html` diretamente no navegador. O projeto funciona offline, sem dependências.
-4. Edite a estrutura em `index.html`, a identidade visual em `css/style.css` e o simulador em `js/main.js`.
+## Recursos
+- 11 módulos, checklist por missão, referências e validação numérica (±2%, unidades indicadas).
+- Editor DC por nós e importação de texto CircuitJS; uma fonte DC ideal, resistores, fios e terra. Validação de topologia das três primeiras montagens DC, não de todas as tarefas de cada missão.
+- Bancada série RC, RL e RLC; resposta ao degrau com condições iniciais nulas e regime senoidal permanente. Resistência interna e tolerância alteram R; ruído de leitura é sintético e determinístico.
+- CSV, impressão da bancada em PDF via navegador, exportação/importação JSON de progresso local e visualização docente.
+- Exercício parametrizado de divisor de tensão; temas claro, escuro e alto contraste e ajuste de fonte.
 
-## Conferir o laboratório
-
-O modelo é um RC série ideal, com degrau de tensão e capacitor inicialmente descarregado. Os valores iniciais de 10 kΩ, 100 µF e 5 V devem produzir τ = 1 s, V(τ) ≈ 3,161 V e t₉₀ ≈ 2,303 s. Dobre a resistência e compare os tempos no eixo horizontal. O botão de restauração recupera a configuração inicial.
-
-## Versionar mudanças
-
-```bash
-git status
-git diff
-git add index.html css/style.css js/main.js README.md
-git commit -m "content: atualiza laboratório de circuitos"
-git push origin main
+## Verificação
+```sh
+node circuit-engine.test.mjs
+node advanced-math.test.mjs
 ```
+O workflow de CI executa verificações de sintaxe e testes de regressão. Os testes não substituem verificação experimental, auditoria de acessibilidade ou ensaios ponta a ponta.
 
+## Limites conhecidos
+O editor não é um SPICE geral: não há semicondutores, múltiplas fontes, transformadores ou topologia AC arbitrária. CircuitJS é externo; a leitura direta só é possível com uma instalação compatível de mesma origem. A importação manual é a alternativa. Checklists são autodeclarados; os resultados numéricos não comprovam montagem. O progresso permanece no navegador, sem autenticação, servidor ou sincronização remota. Não há tutor baseado em IA. A bibliografia oficial deve ser confirmada com o docente.
