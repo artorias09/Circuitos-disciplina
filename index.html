@@ -66,4 +66,4 @@ const theme=$('site-theme'),font=$('site-font');try{theme.value=localStorage.get
 function apply(){document.documentElement.dataset.theme=theme.value||'light';document.documentElement.style.fontSize=(font.value||16)+'px';try{localStorage.setItem('circuit-theme',theme.value);localStorage.setItem('circuit-font',font.value)}catch{}}
 theme.onchange=font.onchange=apply;$('access-reset').onclick=()=>{theme.value='light';font.value='16';apply()};apply();
 })();
-</script></body></html>
+</script><script type="module" src="./circuit-analysis.mjs"></script></body></html>
