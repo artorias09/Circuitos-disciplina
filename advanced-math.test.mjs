@@ -1,0 +1,15 @@
+import {series,exercise} from './advanced-math.mjs';
+import assert from 'node:assert/strict';
+const base={R:1000,L:.01,C:1e-6,V:5,f:1000,t:.001,kind:"RC"};
+const eq=(a,b)=>Math.abs(a-b)<1e-8*Math.max(1,Math.abs(b));
+assert.ok(eq(series(base).step,5*(1-Math.exp(-1))));
+assert.ok(eq(series({...base,kind:"RL",t:.00001}).step,.005*(1-Math.exp(-1))));
+assert.ok(eq(series({...base,kind:"RLC",R:200,t:.0001}).step,5*(1-2/Math.E)));
+assert.equal(series({...base,kind:"RLC",R:50}).regime,"Subamortecido");
+assert.equal(series({...base,kind:"RLC",R:400}).regime,"Superamortecido");
+assert.ok(eq(series({...base,kind:"RLC",t:0}).step,0));
+assert.ok(eq(series(base).S**2,series(base).P**2+series(base).Q**2));
+assert.ok(eq(series({...base,f:1/(2*Math.PI*.001)}).vc,5/Math.sqrt(2)));
+assert.deepEqual(exercise(42),exercise(42));
+const e=exercise(42);assert.ok(eq(e.I*e.R1/1000+e.Vout,e.V));
+console.log('10 advanced tests passed');
