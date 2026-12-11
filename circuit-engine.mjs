@@ -10,7 +10,7 @@ for(const line of raw.trim().split(/\r?\n/)){
  const a=Number(q[1])+","+Number(q[2]),b=Number(q[3])+","+Number(q[4]);root(a);
  if(t==="g"){join(a,"GND");continue}root(b);
  if(t==="w"){join(a,b);continue}
- let value=Number(q[t==="r"?6:8]);
+ let value=Number(q[t==="r"?6:8]);if(t==="v"&&q[9]!==undefined)value+=Number(q[9]);
  if(t==="r"&&!(value>0&&Number.isFinite(value)))throw Error("Resistência inválida.");
  if(t==="v"&&(Number(q[6])!==0||!Number.isFinite(value)))throw Error("Somente fonte DC ideal é aceita.");
  es.push({t,a,b,value});
