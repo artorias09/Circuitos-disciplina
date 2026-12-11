@@ -9,3 +9,4 @@ jobs:
         with:
           node-version: '22'
       - run: node circuit-engine.test.mjs
+      - run: node advanced-math.test.mjs
