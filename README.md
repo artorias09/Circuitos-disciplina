@@ -22,3 +22,6 @@ O workflow de CI executa verificações de sintaxe e testes de regressão. Os te
 
 ## Limites conhecidos
 O editor não é um SPICE geral: não há semicondutores, múltiplas fontes, transformadores ou topologia AC arbitrária. CircuitJS é externo; a leitura direta só é possível com uma instalação compatível de mesma origem. A importação manual é a alternativa. Checklists são autodeclarados; os resultados numéricos não comprovam montagem. O progresso permanece no navegador, sem autenticação, servidor ou sincronização remota. Não há tutor baseado em IA. A bibliografia oficial deve ser confirmada com o docente.
+
+## Engenharia aplicada (v4.2)
+Diagnóstico de seis falhas em divisor ideal, FFT radix-2 de 512 amostras, amplificadores com modelo estático, propagação linear de incerteza, ajuste linear de CSV e três projetos integradores. Não são substitutos de SPICE, instrumentos calibrados ou avaliação experimental. Execute `node engineering-math.test.mjs` para os testes analíticos.
