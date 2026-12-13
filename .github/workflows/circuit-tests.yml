@@ -14,3 +14,4 @@ jobs:
           for file in *.mjs sw.js; do node --check "$file"; done
           node circuit-engine.test.mjs
           node advanced-math.test.mjs
+          node experiment-math.test.mjs
