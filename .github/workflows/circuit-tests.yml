@@ -17,3 +17,4 @@ jobs:
           node experiment-math.test.mjs
           node engineering-math.test.mjs
           node workspace-math.test.mjs
+          node tutor-math.test.mjs

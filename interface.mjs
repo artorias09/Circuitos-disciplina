@@ -1,9 +1,9 @@
 // Progressive enhancement: original links remain functional without this module.
 const index=document.querySelector('#explorar .index-list');
 const anchors=[...index.querySelectorAll(':scope > a')];
-const groups=[{name:'Estudar',ids:[1,2,6,7,8]},{name:'Simular e diagnosticar',ids:[3,4,5,10,13,15]},{name:'Investigar e medir',ids:[11,14,16,18,19]},{name:'Projetos e registros',ids:[9,12,17]}];
+const groups=[{name:'Estudar',ids:[1,2,6,7,8,20]},{name:'Simular e diagnosticar',ids:[3,4,5,10,13,15]},{name:'Investigar e medir',ids:[11,14,16,18,19]},{name:'Projetos e registros',ids:[9,12,17]}];
 const shapes={book:'M3 5h7l2 2 2-2h7v15h-7l-2 1-2-1H3z M12 7v14',wave:'M2 12h4l3-7 6 14 3-7h4',chart:'M3 3v18h18 M6 16l5-6 4 3 5-7',file:'M6 3h9l4 4v14H6z M14 3v5h5 M9 12h7 M9 16h7'};
-const icons=['book','book','wave','wave','wave','book','book','book','file','chart','chart','file','wave','chart','wave','chart','file','chart','chart'];
+const icons=['book','book','wave','wave','wave','book','book','book','file','chart','chart','file','wave','chart','wave','chart','file','chart','chart','book'];
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const items=anchors.map((a,i)=>({id:i+1,a,href:a.getAttribute('href'),title:a.querySelector('h3').textContent,desc:a.querySelector('p').textContent,group:groups.find(g=>g.ids.includes(i+1)).name}));
 function icon(i){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('class','tool-icon');s.setAttribute('aria-hidden','true');const p=document.createElementNS(s.namespaceURI,'path');p.setAttribute('d',shapes[icons[i]]);s.append(p);return s}

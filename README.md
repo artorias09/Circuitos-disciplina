@@ -31,3 +31,6 @@ Varredura paramétrica RC série com até oito curvas, dois cursores, CSV conjun
 
 ## Interface v4.4
 Índice agrupado por finalidade, pesquisa local por assunto (Ctrl/Cmd+K), filtros, retomada da última ferramenta e atalhos persistentes. Referências conceituais: Component Gallery, 60fps, Backgrounds Supply, Isocons, Hugeicons e One Design. CSS e SVG próprios, sem copiar assets nem importar fontes comerciais. Preferências de acessibilidade preservadas.
+
+## Monitor virtual (v4.5)
+Tutor determinístico em português, sem API ou IA generativa. Reconhecimento por palavras-chave, 11 temas da ementa com 3 níveis e variantes numéricas, dicas, resolução, tolerância de 2% e histórico local exportável. A cobertura de cada tema é parcial (por exemplo, SPICE usa previsões analíticas RC; não executa SPICE). Execute `node tutor-math.test.mjs`.
