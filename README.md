@@ -34,3 +34,6 @@ Varredura paramétrica RC série com até oito curvas, dois cursores, CSV conjun
 
 ## Monitor virtual (v4.5)
 Tutor determinístico em português, sem API ou IA generativa. Reconhecimento por palavras-chave, 11 temas da ementa com 3 níveis e variantes numéricas, dicas, resolução, tolerância de 2% e histórico local exportável. A cobertura de cada tema é parcial (por exemplo, SPICE usa previsões analíticas RC; não executa SPICE). Execute `node tutor-math.test.mjs`.
+
+## Design & Quality v4.6
+Persistent responsive navigation and direct entry to the monitor, bench and scientific workspace. Eight Lucide SVGs from version 0.468.0 embedded locally; see LICENSE-LUCIDE. Native CSS transitions and notification patterns inspired by Motion and Sonner; no React dependency. Playwright Chromium and Firefox (four scenarios each), with reports in GitHub Actions. Design heuristics inspired by Impeccable, UI UX Pro Max and Emil Kowalski; these tools were not executed.
