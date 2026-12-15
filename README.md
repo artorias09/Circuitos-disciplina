@@ -28,3 +28,6 @@ Diagnóstico de seis falhas em divisor ideal, FFT radix-2 de 512 amostras, ampli
 
 ## Scientific Workspace (v4.3)
 Varredura paramétrica RC série com até oito curvas, dois cursores, CSV conjunto, configuração compartilhável por link, exportação SPICE do circuito RC de referência e comparação de medições CSV com modelo analítico (RMSE e resíduos). O netlist usa condição inicial nula e análise transiente UIC; requer simulador SPICE externo. Execute `node workspace-math.test.mjs`.
+
+## Interface v4.4
+Índice agrupado por finalidade, pesquisa local por assunto (Ctrl/Cmd+K), filtros, retomada da última ferramenta e atalhos persistentes. Referências conceituais: Component Gallery, 60fps, Backgrounds Supply, Isocons, Hugeicons e One Design. CSS e SVG próprios, sem copiar assets nem importar fontes comerciais. Preferências de acessibilidade preservadas.
